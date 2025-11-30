@@ -8,7 +8,7 @@ In order to use it, the user will need to download the designated mobile applica
 
 ## Requirements & Prerequisites
 
-  1. Made in Unity3D version 2019.14.32f1
+  1. Made in Unity3D version 2019.14.32f1   
   2. Install **Vuforia Engine AR** ( *Version 8.1.12* ) Package from Package Manager.
   3. Create a license key for your application at Vuforia Engine Developer Portal.
 
